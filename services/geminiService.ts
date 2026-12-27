@@ -2,8 +2,13 @@
 import { GoogleGenAI, Type } from "@google/genai";
 import { ScamReport } from "../types";
 
-// Fix: Always use process.env.API_KEY directly as mandated in the guidelines
-const getAI = () => new GoogleGenAI({ apiKey: process.env.API_KEY as string });
+const getAI = () => {
+  const apiKey = process.env.API_KEY;
+  if (!apiKey) {
+    throw new Error("Missing Gemini API key");
+  }
+  return new GoogleGenAI({ apiKey });
+};
 
 // Helper to extract JSON from a potentially markdown-wrapped string
 const sanitizeJsonResponse = (text: string) => {
@@ -12,9 +17,8 @@ const sanitizeJsonResponse = (text: string) => {
 };
 
 export const analyzeScamMessage = async (message: string): Promise<ScamReport> => {
-  // Fix: Create instance right before API call to ensure latest config
-  const ai = getAI();
   try {
+    const ai = getAI();
     // Using Pro model for complex security analysis and reasoning
     const response = await ai.models.generateContent({
       model: 'gemini-3-pro-preview',
@@ -70,9 +74,8 @@ export const analyzeScamMessage = async (message: string): Promise<ScamReport> =
 };
 
 export const getSecurityAdvice = async (query: string): Promise<string> => {
-  // Fix: Create instance right before API call to ensure latest config
-  const ai = getAI();
   try {
+    const ai = getAI();
     const response = await ai.models.generateContent({
       model: 'gemini-3-flash-preview',
       contents: query,

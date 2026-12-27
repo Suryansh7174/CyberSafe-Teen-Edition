@@ -1,10 +1,10 @@
 # CyberSafe: Teen Edition
 
 [![CI](https://github.com/Suryansh7174/CyberSafe-Teen-Edition/actions/workflows/ci.yml/badge.svg)](https://github.com/Suryansh7174/CyberSafe-Teen-Edition/actions/workflows/ci.yml)
-![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?logo=tailwindcss&logoColor=white)
-![Gemini AI](https://img.shields.io/badge/Gemini_AI-GenAI_SDK-8E75B2?logo=googlegemini&logoColor=white)
+![React](https://img.shields.io/badge/React_19-161b22?style=flat-square&logo=react&logoColor=c9a66b)
+![TypeScript](https://img.shields.io/badge/TypeScript_5.7-161b22?style=flat-square&logo=typescript&logoColor=c9a66b)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_3.4-161b22?style=flat-square&logo=tailwindcss&logoColor=c9a66b)
+![Gemini AI](https://img.shields.io/badge/Gemini_AI-161b22?style=flat-square&logo=googlegemini&logoColor=c9a66b)
 
 A gamified cybersecurity hub built for teenagers to master online safety through AI-powered scam detection, password strength auditing, interactive challenges, and mini-games.
 

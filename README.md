@@ -12,11 +12,11 @@ A gamified cybersecurity hub built for teenagers to master online safety through
 
 ## Features
 
-- **AI Scam Detector (`components/ScamDetector.tsx`)** — Analyzes suspicious messages and phishing patterns using Google Gemini (`@google/genai`).
-- **AI Safety Coach (`components/AICoach.tsx`)** — Conversational cybersecurity guidance tailored for teens.
-- **Password Vault & Audit (`components/PasswordVault.tsx`)** — Evaluates password strength and encourages strong hygiene habits.
-- **HackBlitz Mini-Game & Challenges (`components/Game.tsx`, `components/Challenges.tsx`)** — Interactive missions, daily check-ins, XP rank-ups, and unlockable achievements.
-- **Security Dashboard (`components/Dashboard.tsx`)** — Progress tracking and visual analytics powered by Recharts.
+- **AI Scam Detector (`components/ScamDetector.tsx`)** - Analyzes suspicious messages and phishing patterns using Google Gemini (`@google/genai`).
+- **AI Safety Coach (`components/AICoach.tsx`)** - Conversational cybersecurity guidance tailored for teens.
+- **Password Vault & Audit (`components/PasswordVault.tsx`)** - Evaluates password strength and encourages strong hygiene habits.
+- **HackBlitz Mini-Game & Challenges (`components/Game.tsx`, `components/Challenges.tsx`)** - Interactive missions, daily check-ins, XP rank-ups, and unlockable achievements.
+- **Security Dashboard (`components/Dashboard.tsx`)** - Progress tracking and visual analytics powered by Recharts.
 
 ## Project Structure
 
@@ -49,3 +49,10 @@ A gamified cybersecurity hub built for teenagers to master online safety through
    ```bash
    npm run build
    ```
+
+## Scope & Limitations
+
+- This is an **educational** web application designed to teach teens safer online habits.
+- The **Password Vault & Audit** module is for learning password-strength hygiene only; it is **not** a production password manager. Do not enter real passwords.
+- Live AI features (`ScamDetector`, `AICoach`) require a user-supplied `GEMINI_API_KEY` and fall back gracefully when unset. For public multi-user deployments, route Gemini requests through a server-side proxy rather than embedding a secret key in client bundles.
+- Automated unit/E2E test coverage is not yet configured; CI currently validates TypeScript type-checking (`tsc --noEmit`) and production bundling (`vite build`).
